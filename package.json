@@ -2,16 +2,8 @@
   "name": "react-shadcn-ui",
   "version": "1.0.0",
   "description": "A collection of beautifully designed React components based on Shadcn/UI and Radix UI, with Tailwind CSS v4 support",
-  "author": "Your Name",
+  "author": "bobby_plus",
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/yourusername/react-shadcn-ui"
-  },
-  "homepage": "https://github.com/yourusername/react-shadcn-ui#readme",
-  "bugs": {
-    "url": "https://github.com/yourusername/react-shadcn-ui/issues"
-  },
   "keywords": [
     "react",
     "shadcn",
